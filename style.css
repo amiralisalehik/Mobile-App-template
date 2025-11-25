@@ -1,0 +1,85 @@
+body {
+    font-family: 'Arial', sans-serif;
+
+}
+.logo{
+    height: 50px;
+    width: auto;
+}
+.half-line {
+    display: inline-block;
+    width: 50%;
+  }
+
+.header {
+    background: #00c9ff; 
+    /* background: -webkit-linear-gradient(to right, #92e3fe, #00c9ff);
+    background: linear-gradient(to right,#92e3fe, #00c9ff); */
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.iphone {
+    width: 250px;
+    height: auto;
+    border-radius: 40px;
+  }
+
+  .final {
+    background: #00c9ff; 
+    /* background: -webkit-linear-gradient(to right, #92e3fe, #00c9ff);
+    background: linear-gradient(to right,#92e3fe, #00c9ff); */
+    color: white;
+    padding-top: 100px;
+}
+
+.box-handel{
+    width: 100%;
+    height: 200px; /* تنظیم ارتفاع برای div */
+    background: linear-gradient(to bottom,#00c9ff 50%, #fff 50%);
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.namar{
+    height: 60px;
+}
+
+.box{
+    padding-top: 20px;
+    margin: auto auto;
+    height: 90px;
+    width: 350px;
+    font-size: 32px;
+    background: linear-gradient(to bottom,#f72754, #ff4c15);
+    color: #fff;
+    border-radius: 9px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+ 
+.contact-section {
+    text-align: center;
+    padding: 50px 0;
+}
+.footer {
+    background: #001d5a;
+    color: #ffffff;
+    padding: 20px 0;
+}
+
+ul {
+    list-style-type: none; /* حذف نقطه‌ها */
+    padding: 0; /* حذف پدینگ پیش‌فرض */
+  }
+  ul li {
+    text-decoration: none; /* حذف خط زیرین */
+  }
+
+  a {
+    color: inherit; /* استفاده از رنگ متن والد */
+    text-decoration: none; /* حذف خط زیرین */
+  }
